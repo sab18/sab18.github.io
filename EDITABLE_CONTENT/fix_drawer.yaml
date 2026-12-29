@@ -1,0 +1,31 @@
+title: Fix Drawer
+date: June 16, 2026
+abstract: 
+  I didn't realize I said "drawer" weirdly until I went to college and everyone started making fun of me.  Same with "room."  I can't say it anyway other than "rum" even if I try.  Recently I was on the phone with insurance and she said I have a southern twang.  That is not the first, and surely won't be the last time I get that comment.
+
+  My accent is beside the point though.  We're here to talk about drawers and fixing.
+  
+  At one point a piece of hardware that allowed the kitchen drawers to glide smoothly broke.  I ended up replicating the piece in CAD and 3D printing it.  This was a super straightforward project idk why I'm even writing about it, but hey, why not.
+
+method: 
+  1. Break your drawer.  2. Take some measurements on the broken piece.  3. Model it in CAD (Fig 1).  4. Print it out (Fig 2).  5. Install replacement (Fig 3).
+
+  <figure class="auto-figure" id="fig1">
+    <img src="assets/images/fix_drawer/Fig_1.png" alt="CAD of replacement piece.">
+      <figcaption>Figure 1</figcaption>
+  </figure>
+
+  <figure class="auto-figure" id="fig2">
+    <img src="assets/images/fix_drawer/Fig_2.jpg" alt="In tact piece, broken piece, and 3D print of piece.">
+      <figcaption>Figure 2</figcaption>
+  </figure>
+
+  <figure class="auto-figure" id="fig3">
+    <img src="assets/images/fix_drawer/Fig_3.jpg" alt="Installed replacement piece.">
+      <figcaption>Figure 3</figcaption>
+  </figure>
+
+
+discussion:
+
+  Wahoo I fixed the from-the-70's drawer quickly and easily.

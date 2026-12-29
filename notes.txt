@@ -1,9 +1,25 @@
 to do:
 
+
+12/27:
+[] towel holder
+[] shelves - dimensions, link to desk, new setup pic
+[] desk
+[] dress
+[] tent page?
+
+//
+[] bed
+
+
+
+
+
+
 current:
-[] read through and fix website page
+[x] read through and fix website page
 [x] add gram button page
-    [] make sure circuit drawing matches to code...
+    [x] make sure circuit drawing matches to code...
 
 
 general:

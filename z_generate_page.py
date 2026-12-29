@@ -214,6 +214,6 @@ if __name__ == "__main__":
     #         print(f"Deleted existing {file_name} for testing.")
 
     # for page_name, page_type in all_prog_dict.items():
-    page_name="Gram Meds Notification Button"
+    page_name="Pillow Cases"
     page_type= "irl_projects_list"  #irl_projects_list, digital_projects_list
     create_portfolio_page(page_name, page_type)

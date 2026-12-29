@@ -10,11 +10,9 @@ method: |
   <div class="figure-row">
     <figure class="auto-figure" id="fig1a">
       <img src="assets/images/dresser/Fig_1_a.png" alt="Dresser v1 side view">
-      <img src="assets/images/dresser/Fig_1_a.png" alt="Dresser v1 side view">
         <figcaption>Figure 1a</figcaption>
     </figure>
     <figure class="auto-figure" id="fig1b">
-      <img src="assets/images/dresser/Fig_1_b.png" alt="Dresser dresser drawer bottom view">
       <img src="assets/images/dresser/Fig_1_b.png" alt="Dresser dresser drawer bottom view">
         <figcaption>Figure 1b</figcaption>
     </figure>
@@ -25,11 +23,9 @@ method: |
   <div class="figure-row">
     <figure class="auto-figure" id="fig2a">
       <img src="assets/images/dresser/Fig_2_a.png" alt="Dresser v2 front view">
-      <img src="assets/images/dresser/Fig_2_a.png" alt="Dresser v2 front view">
         <figcaption>Figure 2a</figcaption>
     </figure>
     <figure class="auto-figure" id="fig2b">
-      <img src="assets/images/dresser/Fig_2_b.png" alt="Dresser drawer v2 back view">
       <img src="assets/images/dresser/Fig_2_b.png" alt="Dresser drawer v2 back view">
         <figcaption>Figure 2b</figcaption>
     </figure>
@@ -39,24 +35,21 @@ method: |
 
   <figure class="auto-figure" id="fig3">
     <img src="assets/images/dresser/Fig_3.png" alt="Dresser v3 front view">
-    <img src="assets/images/dresser/Fig_3.png" alt="Dresser v3 front view">
       <figcaption>Figure 3</figcaption>
   </figure>
 
-  I worked on the getting the dimensions right quite a bit for this version.  You can see in Fig 4a, my many sketchbook calculations to get proper parametricity.  I was trying to factor in consistent tolerences between all parts which added an extra layer of complexity.
+  I worked on the getting the dimensions right quite a bit for this version.  You can see in Fig 4a, my many sketchbook calculations to get proper parametricity.  I was trying to factor in consistent tolerences between all parts which added an extra layer of consideration that my brain hasn't flexed in years.
 
   <div class="figure-row">
     <figure class="auto-figure" id="fig4a">
       <img src="assets/images/dresser/Fig_4_a.jpg" alt="Sketchbook calculations">
-      <img src="assets/images/dresser/Fig_4_a.jpg" alt="Sketchbook calculations">
         <figcaption>Figure 4a</figcaption>
     </figure>
     <figure class="auto-figure" id="fig4b">
-      <img src="assets/images/dresser/Fig_4_b.png" alt="Onshape Variable Table">
       <img src="assets/images/dresser/Fig_4_b.png" alt="Onshape Variable Table">
         <figcaption>Figure 4b</figcaption>
     </figure>
   </div>
 
 discussion: |
-  This was a fun short term project.  I didn't end up making the dresser (for the best) but I learned a lot along the way.  For starters, setting up project variables to allow for modularity within the design was a necessity and a good practice for all future builds.  Further, the first version was quite slow to design.  It was easier for me to delete and redo a shape if I messed up than modify it.  I didn't understand dimensioning or what most of the tools did.  By the end of v3, I was using shortcuts and could navigate the platform much faster.  I still don't know what all the tools do, but I have much more familiarity with Onshape in general and its capabilities.  Another main learning from this project is using Assemblies.  Previously I've only ever made a single part for a project, but when designing the dresser, I had to make left and right drawers plus the base skeleton.  Piecing everything together made the rendering feel more legitimized and professional looking.  The cherry on top was learning how to use Mates and the Slider Mate Tool to give the drawers real functionality in the assembly.  The project really came together when the drawers actually slid into each other.  There are still some tolerence issues and minor tweaks I'd make if I was actually going to build this dresser, but I'm happy with how it turned out for the time being.  In the future I'd consider using real drawer sliders in place of the current wooden system, but I avoided them for this project to keep potential costs down.
+  This was a fun short term project.  I didn't end up making the dresser (for the best) but I learned a lot along the way.  For starters, setting up project variables to allow for modularity within the design was a necessity and a good practice for all future builds.  Further, the first version was quite slow to design.  It was easier for me to delete and redo a shape if I messed up than modify it.  I didn't understand dimensioning or what most of the tools did.  By the end of v3, I was using shortcuts and could navigate the platform much faster.  I still don't know what all the tools do when CADing, but I have much more familiarity with Onshape in general and its capabilities.  Another main learning from this project is using Assemblies.  Previously I've only ever made a single part for a project, but when designing the dresser, I had to make left and right drawers plus the base skeleton.  Piecing everything together made the rendering feel more legitimized and professional looking.  The cherry on top was learning how to use Mates and the Slider Mate Tool to give the drawers real functionality in the assembly.  The project really came together when the drawers actually slid into each other.  There are still some tolerence issues and minor tweaks I'd make if I was actually going to build this dresser, but I'm happy with how it turned out for the time being.  In the future I'd consider using real drawer (draw) sliders in place of the current wooden system, but I avoided them for this project to keep potential costs down.

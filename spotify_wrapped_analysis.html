@@ -30,81 +30,114 @@
 </p>
             <div style="height:18px;"></div>
             <h4>Method & Results</h4>
-            <p>Going into this project, I didn't have any web development experience.  I had dabbled in Python and data analysis, but never made a full fledged webapp.  I used the Plotly Dash framework in Python to make the webapp because that's what ChatGPT told me to do.  ChatGPT was a dear friend throughout this process and I would not have gotten this far without it.  I think this was a good call in the end, becuase everything can be done in Python.
+            <p>Going into this project, I didn't have any web development experience.  I had dabbled in Python and data analysis, but had never made a full fledged webapp.  I used the Plotly Dash framework in Python to make the webapp because that's what the coding gods at the time told me to do.  I think this was a good call in the end, because everything can be done in Python.
 
 If you don't want to read all of this (I mean who would), visiting the website may be more up your alley: <a href="https://saras-top-secret-website.onrender.com/">saras-top-secret-website.onrender.com</a>.  If you want your own Spotify Wrapped Analysis website, fill out the form on the <a href=https://saras-top-secret-website.onrender.com/sign-up>SIGN UP!</a> page.
 
-#### v1 - Initial build
-I spent the early days figuring out what I wanted the website to look like and what features to include.  I initially began brainstorming stats I wanted to have in the website and its general form.  I started v1 somewhere around Jan 2024.  It was pretty basic, but really cool to see my vision come to life (albeit just locally).  Just creating a really simple Dash App was super cool at the time and then starting to plug my own data into that felt even cooler.  Back then I didn't have anything saved on GitHub.  I remember I had spent a week straight working until 1am trying to get everything up and running and debugged.  I finally got it to a place I was happy with and my laptop malfunctioned, and I lost most of my progress.  That was a bummer, but a total wake up call that I really do need to use version control.  I was finally able to get back to a working state, not too far from where I left off, and pushed all my changes to GitHub.  Fig 1 is a screenshot of the Homepage when the website was in its infancy.
+
+<p><strong>v1 - Initial build</strong></p>
+
+<p>
+I spent the early days figuring out what I wanted the website to look like and what features to include.  I initially began brainstorming stats I wanted to have in the website and its general form.  I started v1 somewhere around Jan 2024.  It was pretty basic, but really cool to see my vision come to life (albeit just locally).  Just creating a really simple Dash App was super cool at the time and then starting to plug my own data into that felt even cooler.  Back then I didn't have anything saved on GitHub.  I remember I had spent a week straight working until 4am trying to get everything up and running and debugged.  I finally got it to a place I was happy with and my laptop malfunctioned, and I lost most of my progress.  That was a bummer, but a total wake up call that I really do need to use version control.  I was finally able to get back to a working state, not too far from where I left off, and pushed all my changes to GitHub.  Fig 1 is a screenshot of the <code>Homepage</code> when the website was in its infancy.
+</p>
 
 <figure class="auto-figure" id="fig1">
   <img src="assets/images/spotify_wrapped_analysis/Fig_1.jpg" alt="v1 Homepage screenshot">
     <figcaption>Figure 1</figcaption>
 </figure>
 
+<p>
 As you can see, there are different tabs at the top.  Below is a list of the various pages:
 <div style="margin-left:0;">
-  <p>- Homepage: a brief intro and some old rando pics of me.  (Easter egg, if you click on the images, it'll take you to some of my favorite Youtube music-related videos).
-  <p>- And That's a Wrap: a plot of mins vs year for summative listening mins history.</p>
-  <p>- High Five: top songs and artists every year, wich some pictures of me and my buddies from the year.</p>
-  <p>- In the Name of New Music: a random song generator to recommend songs pulled from my entire listening discography.</p>
-  <p>- Fun Facts!: some fun stats about my listening habits including total minutes listened since creating my spotify acct, coutries I've listened to music in, top listened to songs, most back-toback plays, etc.</p>
-  <p>- Under Construction: where the webapp is headed.</p>
-</div>
-  Deploying was honestly one of the biggest challenges with this project.  Figuring out how to host it on some server so that it could be publicly accessible was quite the journey.  Initially I tried Heroku and PythonAnywhere, but I couldn't really figure out how to work either of them.  Eventually I found <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ">Charming Data</a> on Youtube, who recommended deploying via Render.  After dozens of rewatches and attempts to <a href=https://youtu.be/XWJBJoV5yww?si=YDYPmVfxVgoik-6v>this</a> video, I finally got it to work.  The worst part is the waiting period - making a change, deploying, sitting around for 5 minutes waiting to see if it'll work, only to have a new error pop up.  I think I finally got it to deploy a couple days before I went to Japan back in 2024.  It was a chaotic few days trying to scramble to get it done by my self induced dead line, but it all came together in the end.  I had to consolidate a lot of the code to be in the <code>app.py</code> file / root directory, but it was working nonetheless.  Also, a src folder was critical to have for the way I deployed with dash-tools via dashtools gui.  Equally important was having the line <code>server = app.server</code> in the <code>app.py</code> file so that Render could find the server instance.  There are other important files needed for deployment too, namely <code>render.yaml</code>, to tell Render how to deploy the app and ofc requirements.txt.
+  <p>- <code>Homepage:</code> a brief intro and some old rando pics of me.  (Easter egg, if you click on the images, it'll take you to some of my favorite Youtube music-related videos).
+  <p>- <code>And That's a Wrap:</code> a plot of mins vs year for summative listening mins history.</p>
+  <p>- <code>High Five:</code> top songs and artists every year, wich some pictures of me and my buddies from the year.</p>
+  <p>- <code>In the Name of New Music:</code> a random song generator to recommend songs pulled from my entire listening discography.</p>
+  <p>- <code>Fun Facts!:</code> some fun stats about my listening habits including total minutes listened since creating my spotify acct, coutries I've listened to music in, top listened to songs, most back-to-back plays, etc.</p>
+  <p>- <code>Under Construction:</code> where the webapp is headed.</p>
+
+</p>
+
+<p>
+Deploying was honestly one of the biggest challenges with this project.  Figuring out how to host it on some server so that it could be publicly accessible was quite the journey.  Initially I tried Heroku and PythonAnywhere, but I couldn't really figure out how to work either of them.  Eventually I found <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ">Charming Data</a> on Youtube, who recommended deploying via Render.  After dozens of rewatches and attempts to follow <a href=https://youtu.be/XWJBJoV5yww?si=YDYPmVfxVgoik-6v>this</a> video, I finally got it to work.  The worst part is the waiting period - making a change, deploying, sitting around for 5 minutes waiting to see if it'll work, only to have a new error pop up and another failed deploy email in my inbox.  I think I finally got the website publicly live a couple days before I went to Japan back in 2024.  It was a chaotic few days trying to scramble to get it done by my self induced dead line, but it all came together in the end.  I had to consolidate a lot of the code to be in one massive <code>app.py</code> file / root directory, but it was working nonetheless.  Also, an src folder was critical to have for the way I deployed with dash-tools via dashtools gui.  Equally important was having the line <code>server = app.server</code> in the <code>app.py</code> file so that Render could find the server instance.  There are other important files needed for deployment too, namely <code>render.yaml</code>, to tell Render how to deploy the app and ofc requirements.txt.
+</p>
 
 
-#### v2 - Added functionality, front end embellishments, & databasing
-  
-The next few months (April to July) were full of continuous improvement.  I added the "Superb Lyrics" page that features some of my favorite lyrics.  I also added the "Exposing Myself" (now, "Exposed") page that features a search bar and dispays the first date I listened to every song by a specific artist.  I really like this feature (on of my favorite parts of the website) because it tells me when I first heard about an artist so I can brag about knowing them before they were cool.  The final page I added was called "Rec Me" which provided a page where you could submit a song (or just a message) to me about.  There were some other frontend changes too - adding background photos, highlighting certain table cells based on the artist, and making a unique cursor for the website on Desktop.  One of the main backend changes was changing the way the tab files were stored - I created folders for each tab to segregate tab contents which was a nice organizational touch.  Moreover, the big backend upgrade was adding in a database (to connect to incoming Recommendation submittals).  I also hooked the db up to logins so I can track visitors on the page.  Initially I used SQLite3 for this.  After figuring out how to configure SQLite3 on Render, I couldn't figure out how to actually access the contents of the DB after deploying; I read somewhere that alledgedly SQLite3 and Render aren't compatible.
+<br>
+<p><strong>v2 - Added functionality, front end embellishments, & databasing</strong></p>
+
+<p>
+The next few months (April to July) were full of continuous improvement.  I added the "Superb Lyrics" page that features some of my favorite lyrics.  I also added the <code>Exposing Myself</code> (now, <code>Exposed</code>") page that features a search bar and dispays the first date I listened to every song by a specific artist.  I really like this feature (one of my favorite parts of the website) because it tells me when I first heard about an artist so I can brag about knowing them before they were cool.  The final page I added was called "Rec Me" which provided a page where you could submit a song (or just a message) to me.  There were some other frontend changes too - adding background photos, highlighting certain table cells based on the artist, and making a unique cursor for the website on Desktop.  One of the main backend changes was upgrading the way the tab files were stored - I created folders for each tab to segregate tab contents which was a nice organizational touch.  Moreover, another big backend upgrade was adding in a database (to connect to incoming Recommendation submittals).  I also hooked the db up to logins so I can track visitors on the page but this code is a bit glitchy atm.  Initially I used SQLite3 for this database storage.  After spending a week configuring SQLite3 with my code, I couldn't how to actually access the contents of the DB after deploying through Render; I read somewhere that alledgedly SQLite3 and Render aren't compatible.
+</p>
 
 
-I knew I had to switch to a different database, but I felt stuck and took a break from July - November.  This project was very all or nothing - I'd spend a month working on it nonstop, then take a several month sabbatcal, to finally come pick it back up.  When I finally decided to tackle db mountain, I saw that Google Sheets has an API.  In one version I developed, I configured a big spreadsheet to work as my database.  This was nice and functional, but in the end a bit of a waste of time, since that method would never be scalable.  Instead I went with MongoDB.  I had known MongoDB was the way to go for a while, but intimidated to learn how the system works and tried to get around the inevitable wall.  Integrating MongoDB with my code was quite the challenge.  I tried to to it directly, but that was overwhelming, so I instead made many test apps to add for adding documents to the db.  This process was actually soooo painful, and finally, after many days of struggle I realized I couldn't use _ in the db name or collection name.  Once I figured this out, it was still somewhat choppy sailing hooking everything up, but at least I wasn't scared of capsizing anymore.
+<p>
+I knew I had to switch to a different database, but I felt stuck and took a break from July - November.  This project was very all or nothing - I'd spend a month working on it nonstop, then take a several month sabbatical, to eventually come pick it back up.  When I finally decided to tackle db mountain, I saw that Google Sheets has an API.  In one version of this webapp I developed, I configured a big spreadsheet to work as my database.  This was nice, functional, and user friendly, but in the end a bit of a waste of time, since that method would never be scalable and I ran into several rate limit issues.  Instead, I went with MongoDB.  I had known MongoDB was the way to go for a while, but intimidated to learn how the system works, I tried to get around the inevitable wall in every possible way before I had no choice.  Integrating MongoDB with my code was quite the challenge.  I tried to do it directly to my main repo, but that was overwhelming, so I instead made MANY test apps to build out rough prototypes.  This process was actually soooo painful, and finally, after many days of struggle I realized I couldn't use an underscore ("_") in the db name or collection name and that was the root of many failures.  Once I figured this out, it was still somewhat choppy sailing hooking everything up, but at least I wasn't scared of capsizing anymore.
+</p>
 
-Additionally, I refactored the backend to be completely class based which made the code way more organized and modular.  This was a big undertaking I'd say, but ultimately made the code way more straightforward.  I also create an "Inputs" file so that variables weren't hard coded and therefore I could begin the process of making the app more dynamic and usable for other people.  In the end, v2.1.0 also included some additional fun facts, more embellishments on the Exposing Myself page, a link to the songs on the lyric page, and a Blog tab where I uploaded some photos.  This version was the first public release and felt like it was in a solid place.  In the moment, it felt like this was the biggest thing I have ever created.  I don't know if I'd say the same now, but it definitely felt like an accomplishment to get to this point.
+<p>
+Additionally, for v2, I refactored the backend to be completely class based which made the code way more organized and modular.  This was a big undertaking, but ultimately made the code way more straightforward.  I also created an "Inputs" file so that variables weren't hard coded and therefore I could begin the process of making the app more dynamic and usable for other people.  Maybe in hindsight I should've used a .env file but I don't even think I knew what that was back then.
+</p>
 
-#### v3 - Professionalization
+<p>
+In the end, v2.1.0 also included some additional fun facts, more embellishments on the <code>Exposing Myself</code> page, a link to the songs on the lyric page, and a <code>Blog</code> tab where I uploaded some photos.  This version was the first public release and felt like the app was in a solid place.  In the moment, launching this website felt like it was the biggest thing I had ever done.  I don't know if I'd say the same now, but it definitely felt like an accomplishment to get to a releasable state in the moment.
+</p>
 
-I took a break from working on the webapp, but knew there were a lot of improvements I wanted to make.  On the backend, I further modularized the code by including a basepage class and just overall making it much more efficient.  The look of the webapp also changed - I went from tabs to pages with a menu bar for navigation.  I also added a new Heat Map page that shows listening mins every day for the previous year, added even more fun facts, and upgraded the search function on the Exposing Myself page (at the request of a friend).  There were also a lot of small chagnes too - adding Spotify profile photo as a logo/tab icon, general formatting/margin improvements, etc.  I even added a place for customer webapp sign ups, since the code was finally in a place where making spin off websites for friends was easy to do.  Lastly, I added a Newsletter page where I where I post weekly Newsletters.  
+<br>
+<p><strong>v3 - Professionalization</strong></p>
 
-#### v4 - The Final Version (for now):
+<p>
+I took a break from working on the webapp for a couple months early 2025, but knew there were a lot of improvements I wanted to make.  On the backend, I further modularized the code by including a basepage class and just overall making it much more efficient.  The look of the webapp also changed - I went from tabs to pages with a menu bar for navigation.  I also added a new <code>Heat Map</code> page that shows listening mins every day for the previous year, added even more fun facts, and upgraded the search function on the <code>Exposing Myself</code> page (at the request of a friend).  There were also a lot of small chagnes too - adding Spotify profile photo as a logo/tab icon, general formatting/margin improvements, etc.  I even added a place for customer webapp sign ups, since the code was finally in a place where making spin off websites for friends was easy to do.  Lastly, I added a <code>Newsletter</code> page where I where I post weekly Newsletters (sometimes).  
+</p>
+
+<br>
+<p><strong>v4 - The Final Version (for now)</strong></p>
 <br>
 <figure class="auto-figure" id="fig2">
   <img src="assets/images/spotify_wrapped_analysis/Fig_2.png" alt="Screenshot of website">
     <figcaption>Figure 2</figcaption>
 </figure>
 
+<p>
 There were A LOT of changes made for v4.  
+</p>
 
+<p>
 Front end:
 <div style="margin-left:0;">
   <p>- Exposing Myself includes most recent play date and number of plays, among other things</p>
   <p>- Heatmap carousel gallery (pulled from db) of past customers' listening heatmaps</p>
   <p>- Revamped the initial popup to sign up to my newsletter</p>
   <p>- Add my "logo" and link to a playlist on bottom right corner</p>
-  <p>- Plotting of other customers' data on And That's a Wrap page</p>
+  <p>- Plotting of other customers' data on <code>And That's a Wrap</code> page</p>
 </div>
+</p>
 
+<p>
 Back end:
 <div style="margin-left:0;">
   <p>- Bug fixes for heat map</p>
-  <p>- Further imrpoved BasePage, Page, and MainApp classes for communal attributes (got rid of *kwargs)</p>
+  <p>- Further improved BasePage, Page, and MainApp classes for communal attributes (got rid of *kwargs)</p>
   <p>- Improved pipeline for faster customer turnaround (and adding a input option for self or customer to easily tailor the website)</p>
   <p>- Reorged folder structure for easier navigation</p>
-  <p>- 
+  <p>- ...among other things...  
+</p>
 
-...among other things...  The general theme for this push were the following:
+<p> 
+The general theme for this push were the following:
 <div style="margin-left:0;">
   <p>1. Make the webapp easy to run for other people</p>
   <p>2. Final code refactors for modularity and efficiency</p>
-  <p>3. Allow for dynamic content that references MongoDB, Google Docs, etc. rather than needing a redeploy.  For ex. the And That's a Wrap page pulls my, and customers', data from the db which means I don't need to redeploy to add new data to that page.</p>
+  <p>3. Allow for dynamic content that references MongoDB, Google Docs, etc. rather than needing a redeploy if the display content changes.  For ex. the <code>And That's a Wrap</code> page pulls my, and customers', data from the db which means I don't need to redeploy to add new data to that page.</p>
 </div>
+<p>
 </p>
             <div style="height:18px;"></div>
             <h4>Discussion & Learnings</h4>
-            <p>I've taken a break since August 2025.  There are still numerous things I'd like to add/change, but I have been focusing on other things (or nothing at all).  I also have hopes of one day integrating the website with the Spotify API because there is more versatiliy and dynamicism with that data, though I'm thinking of boycotting Spotify since they're pro AI warfare.  There were many lessons learned throughout this process.  If I could go back, I'd spend more time in the testing phase and focus on making sure everything works as intended rather than rushing to get things done by a certain date.
+            <p>
+I've taken a break since August 2025.  There are still numerous things I'd like to add/change, but I have been focusing on other things (or nothing at all).  I also have hopes of one day integrating the website with the Spotify API because there is more versatility and dynamicism with that data, though I'm thinking of boycotting Spotify since they're pro AI warfare.  There were many lessons learned throughout this process.  If I could go back, I'd spend more time in the testing phase and focus on making sure everything works as intended rather than rushing to get things done by a certain date.
 
-One last note: for a while I was paying for a Render membership so that the website would never spin down causing a min+ wait time to load.  After a few months I learned that you can use <a href="https://cron-job.org">cron-job.org</a> for pinging the website to keep it awake.  Cron Job used to fail a lot (I think the webapp is on the heavier side) so it's not perfect, but it works well enough for being free. 
+One last note: for a while I was paying for a Render membership so that the website would never spin down causing a min+ wait time to load.  After a few months I learned that you can use <a href="https://cron-job.org">cron-job.org</a> for pinging the website on a schedule to keep it awake.  Cron Job used to fail a lot, and then I'd have to reenable it, (I think the webapp is on the heavier side), but it works well enough for being free. 
 </p>
             <div style="height:18px;"></div>
         </section>

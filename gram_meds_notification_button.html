@@ -32,7 +32,7 @@
             <h4>Method & Results</h4>
             <p>I've only ever used Arduinos in the past (college projects, personal tinkering, etc.) but I knew I would need something more sophisticated for this build.  I went with a Raspberry Pi 3 since it can connect to wifi and stuff.
 
-First, I prototyped the button and email functionality.  It's pretty easy to get something working nowadays (I used Claude).  Everything worked first try, to my surprise.  The wiring is pretty simple, as shown in Fig 1.  Even figuring out how to setup Gmail App Password authentication was straightforward.
+First, I prototyped the button and email functionality.  It's pretty easy to get something working nowadays (I used Claude).  Everything worked first try, to my surprise - the wiring is pretty simple, as shown in Fig 1, which helped.  Even figuring out how to setup Gmail App Password authentication was straightforward.
 
 <figure class="auto-figure" id="fig1">
   <img src="assets/images/gram_meds_notification_button/Fig_1.jpg" alt="Wiring prototype">
@@ -42,12 +42,12 @@ First, I prototyped the button and email functionality.  It's pretty easy to get
 In my testing, I realized there was no feedback loop to tell the user that the button press was successful.  I added a simple green LED to the circuit that turns on for a few seconds after the button is pressed to give some reassurance that the email was sent.  Fig 2 shows the final wiring diagram, (the pins might be slightly off from what I did, but the general idea is there).
 
 <figure class="auto-figure" id="fig2">
-  <img src="assets/images/gram_meds_notification_button/Fig_2.png" alt="Final wiring diagram">
+  <img src="assets/images/gram_meds_notification_button/Fig_2.jpg" alt="Final wiring diagram">
     <figcaption>Figure 2</figcaption>
 </figure>
 
 
-After everything was working, I designed a simple enclosure for the entire build to sit in.  The final build is 2 pieces, the main shell and then a small piece that snaps to the bottom just to hold all the pieces in place.  I 3D printed the enclosure using PLA and after some slight printer issues, it came out <i>good enough</i>.
+After everything was working, I designed a simple enclosure for the entire build to sit in.  The final build is 2 pieces, the main shell and then a small piece that snaps into the bottom just to hold all the electronics in place.  I 3D printed the enclosure using PLA and after some slight printer issues, it came out <i>good enough</i>.
 
 Putting everything together, I did some very mediocre soldering.  The final product is pretty simple, but it does the job.  I got a good review from my mom, peep Fig 3.
 
@@ -56,8 +56,9 @@ Putting everything together, I did some very mediocre soldering.  The final prod
     <figcaption>Figure 3</figcaption>
 </figure>
 
-Also, here's the Python code I ended up using:
-<br>
+<p>
+Also, here's the Python code I ended up using (button_notify.py):
+</p>
 
 
 <pre><code>from gpiozero import Button, LED
@@ -113,11 +114,16 @@ button.when_pressed = on_press
 
 print("Ready. Waiting for button press. Ctrl+C to stop.")
 pause()</code></pre> 
-<br>
-This code detects the button is pressed, turns the LED on for 10 seconds, and then sends an email notification through Gmail's SMTP server.
 
-There is also this file:
-<br>
+<p>
+This code detects the button is pressed, turns the LED on for 10 seconds, and then sends an email notification through Gmail's SMTP server.
+</p>
+
+<p>
+There is also this file (button_notify.service):
+</p>
+
+
 <pre><code>[Unit]
 Description=Button Email Notifier
 After=network-online.target multi-user.target
@@ -135,15 +141,14 @@ RestartSec=15
 [Install]
 WantedBy=multi-user.target</code></pre>
 
-<br>
-This code is more "setup" code and tells the Rasperry Pi to automatically launch the .py script every time it boots, which means the entire product is a set-it-and-forget-it type of deal.
-
-Honestly though, if you were to build something similar, it's probably easiest to ask Claude to walk you through it.  I've been trying to use Claude for everything since it seems to be the least bad of all the tech companies, but also I'm embracing that AI-pesketarian lifestyle.  I need to eat some meat, but I try to be off of it when it isn't completely necessary.  Not that it matters, because I think the world is too far gone at this point anyway.
+<p>
+The second file is "setup" code and tells the Rasperry Pi to automatically launch the .py script every time it boots, which means the entire product is a set-it-and-forget-it type of deal.
+</p>
 </p>
             <div style="height:18px;"></div>
             <h4>Discussion & Learnings</h4>
             <p>
-I gave this contraption to my gram and she now uses it every day.  It sits right by her pill box.  I have 2 favorite parts about this build.  First, I like how it directly serves a need.  My mom wanted to have more oversight on when my gram was taking her medication, while maintaining a hands off approach, and this tool directly addresses that.  Second, I like how it is so simple and user friendly.  My gram, who takes several seconds to turn off the tv, has had NO issues simply pressing a big red button!  At some point, it could be cool to try to improve the build, so it could be produced at a small scale, for those in need, but for now, I feel good that I have a baseline knowledge in electronics, programming, etc. to make small gadgets like this to improve the lives of those around me.
+I gave this contraption to my gram and she now uses it every day.  It sits right by her pill box.  I have 2 favorite parts about this build.  First, I like how it directly serves a need.  My mom wanted to have more oversight on when my gram was taking her medication, while maintaining a hands off approach, and this tool directly addresses that.  Second, I like how it is so simple and user friendly.  My gram, who takes several seconds to turn off the tv, has had NO issues simply pressing a big red button!  At some point, it could be cool to try to improve the build, so it could be produced at a small scale, for those in need, but for now, it feelss good to have a baseline knowledge in electronics, programming, etc. to make small gadgets like this to improve the lives of those around me.
 </p>
             <div style="height:18px;"></div>
         </section>

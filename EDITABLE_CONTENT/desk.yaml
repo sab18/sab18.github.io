@@ -1,0 +1,136 @@
+title: Desk
+date: October 20, 2026
+abstract:
+  In my old apt, I felt like my room was full of misfit furniture.  Pretty much everything was a hand-me-down, and nothing quite fit my style or needs.  It was all good enough for a starter room, but we're leveling up in the world, and in my new apt I wanted to make my room more functional and a better representation of my style.  Also, I wanted a room that would inspire me to work on stuff and minimize rotting (stay tuned to see if I can ever stop being addicted to scrolling).
+
+  Anyway, I gave my old desk to my ex-roommate when I moved, which inspired the idea of building a new desk from scratch for my new place.  Honestly, this project felt really intimidating, because I was juggling the desk among several other builds for my new room.  There was also a bit of a time crunch since, at some point, I just needed a desk to work at.  What a journey this project was...
+
+method:
+  I can't remember exactly when I conceived the idea of building my own desk, but I do remember the whole idea revolved around having a really long surface so that I could roll from one end of it to the other in my office chair.  I thought that would be a cool way to compartmentalize work versus personal projects.  Also, I felt taken advantage of by my old desk because it was very small and I couldn't work at my computer and write in a notebook at the same time.  Anyway, maybe this entire project is one big overcompensation in spite of my old desk.  Beyond length, other requirements for the new setup included a workbench feel rather than a desk vibe, something sturdy enough to hold my sewing machine (30 lbs?), and a piece that would be easily transportable if I move again.
+
+  Over Labor Day weekend I got to work designing the build.  Like always, I wanted to finish the desk as fast as possible, so my initial plan was to buy a piece of plywood, cut it to size, screw in some plumbing pipes for the legs, and call it a day.  Needless to say, my one day project turned into a solid month of work.
+
+  The first hiccup came with my initial trip to the hardware store, where the panel saw was out of commission, as shown in Fig 1.  This meant that I couldn't use plywood for the desk top, since a full 4' x 8' sheet wouldn't fit in my car.
+
+  <figure class="auto-figure" id="fig1">
+    <img src="assets/images/desk/Fig_1.jpg" alt="Panel saw out of service.">
+      <figcaption>Figure 1</figcaption>
+  </figure>
+
+  In the heat of the moment, I sprung for some 1" x 5" x 6' boards, which could be glued together to create the 20" x 68" table top.  At this point I was still married to the idea of plumber pipe legs, like in Fig 2, since they are easy to put together and also take apart, however, I swiftly learned that plumber pipes are really heavy and started to have second thoughts.  Regardless, I was in too deep and didn't want to deviate from the plan.
+
+  <figure class="auto-figure" id="fig2">
+    <img src="assets/images/desk/Fig_2.jpeg" alt="Plumber pipe legs.">
+      <figcaption>Figure 2</figcaption>
+  </figure>
+
+  So I carried on with the build and enlisted my friend to help.  The SPF had to be cut down to width, glued together, and then sanded, as in Fig 3.  At one point, I tried to use some wooden dowels to hold the wood together, but getting the inserts to align properly was harder than it was worth.  I ended up just gluing the panels together, which was sufficient.
+
+  <div class="figure-row">
+    <figure class="auto-figure" id="fig3a">
+      <img src="assets/images/desk/Fig_3a.jpg" alt="Gluing">
+        <figcaption>Figure 3a</figcaption>
+    </figure>
+    <figure class="auto-figure" id="fig3b">
+      <img src="assets/images/desk/Fig_3b.jpg" alt="Glue up">
+        <figcaption>Figure 3b</figcaption>
+    </figure>
+    <figure class="auto-figure" id="fig3c">
+      <img src="assets/images/desk/Fig_3c.jpg" alt="Sanding">
+        <figcaption>Figure 3c</figcaption>
+    </figure>
+  </div>
+
+  Many problems arose during this time - cuts weren't straight, I messed up the order of the planks, the list goes on.  In Fig 4, you can see there were some pretty large gaps (1 mm) in certain areas between two planks bc of how crooked the boards' edges were.  Even clamping them together wasn't strong enough to hold their form.  In the end, none of the mistakes were a dealbreaker, for example, I could fill in the gaps with addl wood glue. 
+
+  <figure class="auto-figure" id="fig4">
+    <img src="assets/images/desk/Fig_4.jpg" alt="Gap between boards">
+      <figcaption>Figure 4</figcaption>
+  </figure>
+
+  Ultimately, this table top looked good, and I started assembly.  Turns out there was one fatal flaw in my design - the pipes I got were not the right dimensions.  They were slightly too big, and the desk had a 4" underbite.  This was honestly a semi easy fix - I just needed the stretcher pipe to be a few inches shorter.  In the end though, I took the opportunity to rethink the desk.  I'm not sure if this was the universe telling me to restart, but that's what I ended up doing.  This was a bummer since I already poured a lot of time and money into the first version, but I think worked out in the end.  At this point I was less than thrilled about how industrial the pipe legs look, and maybe deep down was excited to have an excuse to scrap my initial plan. 
+  
+  While I prepped for v2, I made a makeshift desk out of the og tabletop and some old boxes (Fig 5).  When moving it to my room, I realized that the desk top was smaller than what I actually wanted, and decided to increase the size to 84" x 24".
+
+  <figure class="auto-figure" id="Fig5">
+    <img src="assets/images/desk/Fig_5.jpeg" alt="Makeshift desk">
+      <figcaption>Figure 5</figcaption>
+  </figure>
+
+  There were two unanswered questions as I designed the new desk.  First, how thick do I make it?  Second...legs?
+
+  In terms of thickness, I felt like the v1 tabletop was a bit too flexible for my comfort.  I spent a decent amount of time brainstorming ways to increase the rigidity of the tabletop.  I could of course just make the slab thicker, but then the entire piece would be significantly heavier.  Rather than just buying thicker wooden planks, I toyed with the idea of creating some faux plywood by repurposing v1's tabletop.  The thought was to glue two layers of 1" planks together to form the tabletop, but orient the woodgrain perpendicular to eachother.  This would be strong than just increasing the stock wood's thickness and would add some additional aesthetic spice.  In the end though, I was unsure about how effective that would be at preventing bowing and felt uneasy about persuing this solution further.  I could also add some sort of bracing in the middle of the tabletop down to the floor/legs.  This would definitely add structural integrity, but would complicate the design and look less visually appealing.  My final idea was to add some metal bars to the underside of the desk to prevent flexing.  This seemed like the easiest path forward, as I could just screw those into the bottom of the tabletop once it was done, so I tabled this question for now.
+
+  Next up, the legs were still a big unknown.  At the very start of this build I thought making my own legs could be cool, but to do it right, I'd need to wooden joints.  Initially, this felt quite intimidating and also time consuming, which is how we ended up with the plumber pipe idea.  In v2, I decided wooden legs were more up my alley.  I of course entertained the idea of just buying some desk legs, but that would've been lame and defeated the purpose of making a desk myself.  
+
+  Another factor in the build was that I wanted to put the legs on hinges so that the table would be collapsable (inspired by that old folding table your family has had forever...but where did it come from?).  This would make it easier to move the desk in and out of my apt, which is always a factor for me when thinking about room decor.  Anyway, Fig 6 is a rough design of v2 after much deliberation.  I'm not sure if all the dimensions are right in the image, but you get the point.
+
+  <figure class="auto-figure" id="fig6">
+    <img src="assets/images/desk/Fig_6.jpg" alt="Render of desk">
+      <figcaption>Figure 6</figcaption>
+  </figure>
+
+  With a design in hand, it was time for supplies.  Checkout the wood haul in Fig 7.  I don't like having a car in a city, but stuff like this makes it worth it.  The tabletop build was pretty straightforward, and I took some learnings from the first one to make this second iteration easier, better, and faster.  Once the new desk top was made, I moved on to the uncharted territory (legs and joints!).
+
+  <figure class="auto-figure" id="Fig7">
+    <img src="assets/images/desk/Fig_7.jpg" alt="Wood haul">
+      <figcaption>Figure 7</figcaption>
+  </figure>
+
+  I started the legs and again enlisted my friend for help.  I realized that the structural integrity of the table would be of great concern if I stuck with 2" x 2" (nominal) wood I initially purchased so instead I opted to cut the edges off of normal 2x4's to achieve 2" x 3" legs (Fig 8a).  Then, to achieve the joints, I marked what had to be cut out on each leg (Fig 8b) so that the pieces of wood would fit together and lock into place.  The voids were cut out on the table saw, as shown in Fig 8c, and then sanded down.
+
+  <div class="figure-row">
+    <figure class="auto-figure" id="Fig8a">
+      <img src="assets/images/desk/Fig_8a.jpg" alt="Cutting 2x4's down">
+        <figcaption>Figure 8a</figcaption>
+    </figure>
+    <figure class="auto-figure" id="Fig8b">
+      <img src="assets/images/desk/Fig_8b.jpg" alt="Marking voids">
+        <figcaption>Figure 8b</figcaption>
+    </figure>
+    <figure class="auto-figure" id="Fig8c">
+      <img src="assets/images/desk/Fig_8c.jpg" alt="Table saw work">
+        <figcaption>Figure 8c</figcaption>
+    </figure>
+  </div>
+
+  Next, I glued all the joints together, as in Fig 9.  Honestly, making these joints felt really daunting going into it, but in reality, if you go step by step, it isn't too bad after all.
+
+  <div class="figure-row">
+    <figure class="auto-figure" id="Fig9a">
+      <img src="assets/images/desk/Fig_9a.jpg" alt="Final joint">
+        <figcaption>Figure 9a</figcaption>
+    </figure>
+    <figure class="auto-figure" id="Fig9b">
+      <img src="assets/images/desk/Fig_9b.jpg" alt="Overnight glue up">
+        <figcaption>Figure 9b</figcaption>
+    </figure>
+  </div>
+
+  Once the leg frame was done, the final step was attaching the legs to the tabletop, as in Fig 10.  As I mentioned, I wanted to build something that was collapsable.  I spent time searching for hardware that would work, and eventually found some hinges that would do the trick.  We screwed them into the legs and tabletop, and to my delight, they work well.
+
+  <figure class="auto-figure" id="Fig10">
+    <img src="assets/images/desk/Fig_10.jpg" alt="Hinge">
+      <figcaption>Figure 10</figcaption>
+  </figure>
+
+  Lastly, after the tabletop was glued up, the legs were jointed together, and the two were attached via the hinges, I oiled the final product using a danish oil and then let it set for a couple days.  The smell was strong but subsided after some time.  I never added the metal rods to increase rigidity, but so far that hasn't been a problem.  Maybe I'll get to it one day, but that seems unlikely.
+
+  <figure class="auto-figure" id="Fig11">
+    <img src="assets/images/desk/Fig_11.jpg" alt="Oiling desk">
+      <figcaption>Figure 11</figcaption>
+  </figure>
+
+  Eventually I brought the desk back to my house and moved it into my room.  I ended up breaking something in my car as I was shoving the desk into it, but that's a fix for another day.  Fig 12 is the final look of the desk.  It's far from perfect, but it is also exactly what I pictured.  You can even see the horizontal stretcher that acts as a foot rest and holds the legs in place.  The stretcher isn't glued in, so it can be removed to allow the legs to fold in for easy transport of the desk.
+
+  <figure class="auto-figure" id="Fig12">
+    <img src="assets/images/desk/Fig_12.jpeg" alt="Final Desk!">
+      <figcaption>Figure 12</figcaption>
+  </figure>
+
+discussion:
+  Even though I measured twice, I cut way more than one time during this project.  There are a million things I would do differently if I could do it again - make it less wobbly, probably thicken the slab so the desk is sturdy enough to sit on, flip every other board to prevent warping, make the joints tighter, etc.  Maybe I'll get around to that when I move into a home and want to settle down.  The perils of being a novice woodworker with limited time on their hands and learning as they go.  In a way, I"m excited to build another desk to see how much better I can make it.  If I have a jointer and a planer at my disposal, it'd be game over.
+  
+  Desipite all the flaws, I am very happy with the end result.  I used a soft wood, which was an interesting choice, but I want the desk to feel lived in over time and show it too.  No coasters needed!  
+  
+  All in all, the desk cost me maybe $200.  A quarter on the first version screw ups and then the rest for the real thing.  I could've probably gotten a setup for free or for much cheaper, but that was never the point.  Now I have a desk that I made that fits the space exactly as I wanted it to.  Many times I wanted to quit, but I'm so glad I stuck with it.  Now when people ask me, "Where did you get that desk?" I can be like, "Oh, I made it."  Or even if people don't ask me, I can still be like, "I made this desk."
