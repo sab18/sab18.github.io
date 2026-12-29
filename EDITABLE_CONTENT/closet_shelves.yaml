@@ -24,11 +24,11 @@ method:
 
   <div class="figure-row">
     <figure class="auto-figure" id="fig3">
-      <img src="assets/images/closet_shelves/Fig_3a.jpg" alt="Cutting">
+      <img src="assets/images/closet_shelves/Fig_3_a.jpg" alt="Cutting">
         <figcaption>Figure 3a</figcaption>
     </figure>
     <figure class="auto-figure" id="fig4">
-      <img src="assets/images/closet_shelves/Fig_3b.jpg" alt="Initial boards">
+      <img src="assets/images/closet_shelves/Fig_3_b.jpg" alt="Initial boards">
         <figcaption>Figure 3b</figcaption>
     </figure>
   </div>

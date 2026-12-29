@@ -8,19 +8,19 @@ method:
 
   <div class="figure-row">
     <figure class="auto-figure" id="fig1a">
-      <img src="assets/images/og_room_builds/Fig_1a.jpg" alt="Car haul">
+      <img src="assets/images/og_room_builds/Fig_1_a.jpg" alt="Car haul">
         <figcaption>Figure 1a</figcaption>
     </figure>
     <figure class="auto-figure" id="fig1b">
-      <img src="assets/images/og_room_builds/Fig_1b.jpg" alt="Staining">
+      <img src="assets/images/og_room_builds/Fig_1_b.jpg" alt="Staining">
         <figcaption>Figure 1b</figcaption>
     </figure>
     <figure class="auto-figure" id="fig1c">
-      <img src="assets/images/og_room_builds/Fig_1c.jpg" alt="AC cover final product">
+      <img src="assets/images/og_room_builds/Fig_1_c.jpg" alt="AC cover final product">
         <figcaption>Figure 1c</figcaption>
     </figure>
     <figure class="auto-figure" id="fig1d">
-      <img src="assets/images/og_room_builds/Fig_1d.jpg" alt="Bed frame">
+      <img src="assets/images/og_room_builds/Fig_1_d.jpg" alt="Bed frame">
         <figcaption>Figure 1d</figcaption>
     </figure>
   </div>

@@ -28,15 +28,15 @@ method:
 
   <div class="figure-row">
     <figure class="auto-figure" id="fig3a">
-      <img src="assets/images/desk/Fig_3a.jpg" alt="Gluing">
+      <img src="assets/images/desk/Fig_3_a.jpg" alt="Gluing">
         <figcaption>Figure 3a</figcaption>
     </figure>
     <figure class="auto-figure" id="fig3b">
-      <img src="assets/images/desk/Fig_3b.jpg" alt="Glue up">
+      <img src="assets/images/desk/Fig_3_b.jpg" alt="Glue up">
         <figcaption>Figure 3b</figcaption>
     </figure>
     <figure class="auto-figure" id="fig3c">
-      <img src="assets/images/desk/Fig_3c.jpg" alt="Sanding">
+      <img src="assets/images/desk/Fig_3_c.jpg" alt="Sanding">
         <figcaption>Figure 3c</figcaption>
     </figure>
   </div>
@@ -81,15 +81,15 @@ method:
 
   <div class="figure-row">
     <figure class="auto-figure" id="Fig8a">
-      <img src="assets/images/desk/Fig_8a.jpg" alt="Cutting 2x4's down">
+      <img src="assets/images/desk/Fig_8_a.jpg" alt="Cutting 2x4's down">
         <figcaption>Figure 8a</figcaption>
     </figure>
     <figure class="auto-figure" id="Fig8b">
-      <img src="assets/images/desk/Fig_8b.jpg" alt="Marking voids">
+      <img src="assets/images/desk/Fig_8_b.jpg" alt="Marking voids">
         <figcaption>Figure 8b</figcaption>
     </figure>
     <figure class="auto-figure" id="Fig8c">
-      <img src="assets/images/desk/Fig_8c.jpg" alt="Table saw work">
+      <img src="assets/images/desk/Fig_8_c.jpg" alt="Table saw work">
         <figcaption>Figure 8c</figcaption>
     </figure>
   </div>
@@ -98,11 +98,11 @@ method:
 
   <div class="figure-row">
     <figure class="auto-figure" id="Fig9a">
-      <img src="assets/images/desk/Fig_9a.jpg" alt="Final joint">
+      <img src="assets/images/desk/Fig_9_a.jpg" alt="Final joint">
         <figcaption>Figure 9a</figcaption>
     </figure>
     <figure class="auto-figure" id="Fig9b">
-      <img src="assets/images/desk/Fig_9b.jpg" alt="Overnight glue up">
+      <img src="assets/images/desk/Fig_9_b.jpg" alt="Overnight glue up">
         <figcaption>Figure 9b</figcaption>
     </figure>
   </div>
