@@ -19,7 +19,7 @@ irl_projects_list = [
     {"file": "og_room_builds.html", "date": "September 16, 2023"},
     {"file": "dress.html", "date": "May 1, 2026"},
     {"file": "pillow_cases.html", "date": "November 22, 2023"},
-    {"file": "mini_climbing_wall.html", "date": "December 29, 2026"},
+    {"file": "mini_climbing_wall.html", "date": "January 5, 2023"},
 ]
 
 digital_projects_list = [
