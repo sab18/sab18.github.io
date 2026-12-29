@@ -40,5 +40,5 @@ spotlight_projects_list = [
     # {"file": "og_room_builds.html"},
     {"file": "dress.html"},
     # {"file": "pillow_cases.html"},
-    {"file": "mini_climbing_wall.html"},
+    # {"file": "mini_climbing_wall.html"},
 ]
