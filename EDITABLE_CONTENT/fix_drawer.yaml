@@ -8,7 +8,7 @@ abstract:
   At one point a piece of hardware that allowed the kitchen drawers to glide smoothly broke.  I ended up replicating the piece in CAD and 3D printing it.  This was a super straightforward project idk why I'm even writing about it, but hey, why not.
 
 method: 
-  1. Break your drawer.  2. Take some measurements on the broken piece.  3. Model it in CAD (Fig 1).  4. Print it out (Fig 2).  5. Install replacement (Fig 3).
+  1. Break your drawer.  2. Take some measurements on the broken piece.  3. Model it in CAD (Figure 1).  4. Print it out (Figure 2).  5. Install replacement (Figure 3).
 
   <figure class="auto-figure" id="fig1">
     <img src="assets/images/fix_drawer/Fig_1.png" alt="CAD of replacement piece.">

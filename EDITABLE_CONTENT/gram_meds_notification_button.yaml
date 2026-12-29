@@ -5,14 +5,14 @@ abstract: |
 method: |
   I've only ever used Arduinos in the past (college projects, personal tinkering, etc.) but I knew I would need something more sophisticated for this build.  I went with a Raspberry Pi 3 since it can connect to wifi and stuff.
 
-  First, I prototyped the button and email functionality.  It's pretty easy to get something working nowadays (I used Claude).  Everything worked first try, to my surprise - the wiring is pretty simple, as shown in Fig 1, which helped.  Even figuring out how to setup Gmail App Password authentication was straightforward.
+  First, I prototyped the button and email functionality.  It's pretty easy to get something working nowadays (I used Claude).  Everything worked first try, to my surprise - the wiring is pretty simple, as shown in Figure 1, which helped.  Even figuring out how to setup Gmail App Password authentication was straightforward.
 
   <figure class="auto-figure" id="fig1">
     <img src="assets/images/gram_meds_notification_button/Fig_1.jpg" alt="Wiring prototype">
       <figcaption>Figure 1</figcaption>
   </figure>
 
-  In my testing, I realized there was no feedback loop to tell the user that the button press was successful.  I added a simple green LED to the circuit that turns on for a few seconds after the button is pressed to give some reassurance that the email was sent.  Fig 2 shows the final wiring diagram, (the pins might be slightly off from what I did, but the general idea is there).
+  In my testing, I realized there was no feedback loop to tell the user that the button press was successful.  I added a simple green LED to the circuit that turns on for a few seconds after the button is pressed to give some reassurance that the email was sent.  Figure 2 shows the final wiring diagram, (the pins might be slightly off from what I did, but the general idea is there).
 
   <figure class="auto-figure" id="fig2">
     <img src="assets/images/gram_meds_notification_button/Fig_2.jpg" alt="Final wiring diagram">
@@ -22,7 +22,7 @@ method: |
 
   After everything was working, I designed a simple enclosure for the entire build to sit in.  The final build is 2 pieces, the main shell and then a small piece that snaps into the bottom just to hold all the electronics in place.  I 3D printed the enclosure using PLA and after some slight printer issues, it came out <i>good enough</i>.
 
-  Putting everything together, I did some very mediocre soldering.  The final product is pretty simple, but it does the job.  I got a good review from my mom, peep Fig 3.
+  Putting everything together, I did some very mediocre soldering.  The final product is pretty simple, but it does the job.  I got a good review from my mom, peep Figure 3.
 
   <figure class="auto-figure" id="fig3">
     <img src="assets/images/gram_meds_notification_button/Fig_3.jpg" alt="Final product">
